@@ -13,3 +13,9 @@ This folder contains some design pattern examples implemented in Java.
 2. Bridge - Decouples an abstraction from its implementation so that the two can vary independently.
 3. Composite - Composes objects into tree structures to represent part-whole hierarchies.
 4. Facade - Provides a simplified interface to a larger body of code.
+## How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/nirakarmohanty/solid-design-principle.git
+## Youtube video link
+[(<img width="672" height="341" alt="Design Patterns in Java Thumbnail" src="https://github.com/user-attachments/assets/22d0cf36-37b9-461b-a025-de9043d9a7b5" />)](https://youtu.be/8MdFhWL__fE?si=YJfm6v7v2NqHKGnC)
