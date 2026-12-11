@@ -16,6 +16,6 @@ This folder contains some design pattern examples implemented in Java.
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/nirakarmohanty/solid-design-principle.git
+   git clone https://github.com/nirakarmohanty/Designpattern.git
 ## Youtube video link
 [(<img width="672" height="341" alt="Design Patterns in Java Thumbnail" src="https://github.com/user-attachments/assets/22d0cf36-37b9-461b-a025-de9043d9a7b5" />)](https://youtu.be/8MdFhWL__fE?si=YJfm6v7v2NqHKGnC)
