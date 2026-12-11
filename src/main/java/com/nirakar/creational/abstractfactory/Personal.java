@@ -1,4 +1,4 @@
-package com.nirakar.creation.abstractfactory;
+package com.nirakar.creational.abstractfactory;
 
 public class Personal implements Loan {
 	private static final Personal INSTANCE= new Personal();

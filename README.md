@@ -1,12 +1,15 @@
 # Designpattern
-Contains various example of Design pattern
-This folder contains some design pattern examples 
+Contains various examples of Design Patterns.
+This folder contains some design pattern examples implemented in Java.
 
-#Creational 
-1. Singleton - Always return single instance of the class
-2. Factory - Contains Factory of Objects , On require basis Object will be returned from Factory
-3. Prototype - Object can be clone to get the replica of original
-4. Builder - User can use the functionality of his own choices to build the object.
+# Creational 
+1. Singleton - Ensures a class has only one instance and provides a global point of access to it.
+2. Factory - Provides a way to create objects without specifying the exact class of object that will be created.
+3. Prototype - Allows cloning of objects to create new instances.
+4. Builder - Constructs complex objects step by step, allowing customization of the object creation process.
 
-#Structural
-1. Adapter - Interacts between two different classes.
+# Structural
+1. Adapter - Acts as a bridge between two incompatible interfaces.
+2. Bridge - Decouples an abstraction from its implementation so that the two can vary independently.
+3. Composite - Composes objects into tree structures to represent part-whole hierarchies.
+4. Facade - Provides a simplified interface to a larger body of code.

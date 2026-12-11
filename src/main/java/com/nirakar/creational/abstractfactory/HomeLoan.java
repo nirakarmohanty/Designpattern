@@ -1,4 +1,4 @@
-package com.nirakar.creation.abstractfactory;
+package com.nirakar.creational.abstractfactory;
 
 public class HomeLoan implements Loan {
 	private static final HomeLoan INSTANCE= new HomeLoan();
