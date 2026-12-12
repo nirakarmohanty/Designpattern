@@ -1,14 +1,14 @@
-package com.nirakar.creational.singleton;
+package com.nirakar.creational.singleton.complaint;
 
 public class SingletonEagerInitalization {
-	// Eager intialization
+	// Eager initialization
 	private static SingletonEagerInitalization INSTANCE;
 
 	static {
 		try {
 			INSTANCE = new SingletonEagerInitalization();
 		} catch (Exception e) {
-			System.out.println("Error catched ");
+			System.out.println("Error caught ");
 		}
 	}
 

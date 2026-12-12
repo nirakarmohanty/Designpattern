@@ -1,4 +1,4 @@
-package com.nirakar.creational.singleton;
+package com.nirakar.creational.singleton.complaint;
 
 import java.io.Serializable;
 
