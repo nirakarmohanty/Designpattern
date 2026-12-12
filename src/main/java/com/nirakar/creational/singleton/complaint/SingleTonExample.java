@@ -1,7 +1,7 @@
 /**
  * Example of Singleton Design Pattern
  */
-package com.nirakar.creational.singleton;
+package com.nirakar.creational.singleton.complaint;
 
 /**
  * THis class describes Singleton Design pattern

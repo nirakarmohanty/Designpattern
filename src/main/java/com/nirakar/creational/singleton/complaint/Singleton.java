@@ -1,4 +1,4 @@
-package com.nirakar.creational.singleton;
+package com.nirakar.creational.singleton.complaint;
 
 public class Singleton {
 
