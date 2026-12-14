@@ -3,6 +3,14 @@
 /shelf/
 /.idea/workspace.xml
 
+# Enhanced IntelliJ IDEA specific files
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/dictionaries/
+.idea/libraries/
+.idea/modules.xml
+.idea/.name
+
 # Editor-based HTTP Client requests
 /httpRequests/
 
@@ -28,3 +36,31 @@ Thumbs.db
 # Maven specific files
 .mvn/
 .settings/
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej
+
+# Coverage and reports
+/coverage/
+/jacoco.exec
+*.lcov
+*.coverage
+
+# Eclipse specific files
+/.classpath
+/.project
+/.settings/
+
+# Gradle specific files
+.gradle/
+!gradle-wrapper.jar
+
+# Other IDEs
+/vscode/
+/*.iml
+*.ipr
+*.iws
