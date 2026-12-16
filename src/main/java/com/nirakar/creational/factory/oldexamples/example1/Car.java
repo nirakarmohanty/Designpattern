@@ -1,4 +1,4 @@
-package com.nirakar.creational.factory.example1;
+package com.nirakar.creational.factory.oldexamples.example1;
 
 /**
  * Interface Car

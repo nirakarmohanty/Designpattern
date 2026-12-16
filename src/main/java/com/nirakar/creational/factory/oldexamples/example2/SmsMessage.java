@@ -1,4 +1,4 @@
-package com.nirakar.creational.factory.example2;
+package com.nirakar.creational.factory.oldexamples.example2;
 
 public class SmsMessage implements MessageInfo {
 	private static final SmsMessage INSTANCE = new SmsMessage();
