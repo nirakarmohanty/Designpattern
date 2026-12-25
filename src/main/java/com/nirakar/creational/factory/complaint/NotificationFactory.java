@@ -1,16 +1,30 @@
 package com.nirakar.creational.factory.complaint;
 
-public class NotificationFactory{
-    public static Notification createNotification(String title){
-        switch (title.toLowerCase()) {
-            case "email":
+public class NotificationFactory {
+    public static Notification createNotification(String type) {
+
+        if (type == null || type.isEmpty())
+
+            return null;
+
+        switch (type) {
+
+            case "SMS":
+
+                return new SmsNotification();
+
+            case "EMAIL":
+
                 return new EmailNotification();
-            case "sms":
-                return new SMSNotification();
-            case "push":
+
+            case "PUSH":
+
                 return new PushNotification();
+
             default:
-                throw new IllegalArgumentException("Invalid notification type");
+
+                throw new IllegalArgumentException("Unknown notification type: " + type);
+
         }
     }
 }

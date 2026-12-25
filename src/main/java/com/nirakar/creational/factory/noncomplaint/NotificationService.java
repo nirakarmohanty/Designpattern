@@ -1,32 +1,30 @@
 package com.nirakar.creational.factory.noncomplaint;
-/**
- * NotificationService class is responsible for sending notifications based on the specified type.
- * It supports three types of notifications: EMAIL, SMS, and PUSH.
- */
+
 public class NotificationService {
 
-    public void sendNotification(String type, String message) {
+    public void sendNotification(String type) {
 
         if (type.equalsIgnoreCase("EMAIL")) {
 
-            EmailNotification email = new EmailNotification();
+            EmailNotification emailNotification = new EmailNotification();
 
-            email.sendEmail(message);
+            emailNotification.sendNotification();
 
         } else if (type.equalsIgnoreCase("SMS")) {
 
-            SMSNotification sms = new SMSNotification();
+            SmsNotification smsNotification = new SmsNotification();
 
-            sms.sendSMS(message);
+            smsNotification.sendNotification();
 
         } else if (type.equalsIgnoreCase("PUSH")) {
 
-            PushNotification push = new PushNotification();
+            PushNotification pushNotification = new PushNotification();
 
-            push.sendPush(message);
+            pushNotification.sendNotification();
 
         } else {
-            throw new IllegalArgumentException("Invalid notification type: " + type);
+
+            System.out.println("Invalid notification type.");
         }
     }
 }

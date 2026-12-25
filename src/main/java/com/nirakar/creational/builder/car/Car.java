@@ -1,4 +1,4 @@
-package com.nirakar.creational.builder;
+package com.nirakar.creational.builder.car;
 
 public class Car {
 	private String brand;
