@@ -1,4 +1,4 @@
-package com.nirakar.creational.factory.example3;
+package com.nirakar.creational.factory.oldexamples.example3;
 
 public class Doctor implements Hospital {
 
