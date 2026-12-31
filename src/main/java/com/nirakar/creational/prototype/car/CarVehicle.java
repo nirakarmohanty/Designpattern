@@ -1,4 +1,4 @@
-package com.nirakar.creational.prototype;
+package com.nirakar.creational.prototype.car;
 
 import java.util.ArrayList;
 import java.util.List;

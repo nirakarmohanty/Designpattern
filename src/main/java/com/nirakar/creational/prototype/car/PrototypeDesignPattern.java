@@ -1,4 +1,4 @@
-package com.nirakar.creational.prototype;
+package com.nirakar.creational.prototype.car;
 
 /**
  * Prototype design pattern is nothing but its cloning of Object. THis is
